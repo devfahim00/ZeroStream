@@ -20,7 +20,7 @@
 
 notice:
   enabled: true
-  title: "Welcome to ZeroStream CH"
+  title: "This app is build with love"
   message: "Install an extension from the Extensions tab and start streaming."
   url: "https://t.me/projectredfox"
   urlLabel: "Join Telegram"
