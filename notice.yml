@@ -17,7 +17,7 @@
 notice:
   enabled: true
   id: "welcome-1"
-  title: "Welcome to ZeroStream"
+  title: "Welcome to ZeroStream CH"
   message: "Install an extension from the Extensions tab and start streaming."
   url: "https://t.me/projectredfox"
   urlLabel: "Join Telegram"
