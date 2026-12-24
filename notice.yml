@@ -1,0 +1,23 @@
+# notice.yml — ZeroStream home banner
+#
+# Everything under `notice:` shows as a card at the top of the app's Home
+# screen. Edit this file on main and every install picks it up on the next
+# Home refresh (no app update needed).
+#
+#   enabled:  true shows the banner, false hides it everywhere.
+#   id:       change the value to re-show a notice users already dismissed.
+#   title:    short bold headline (one line).
+#   message:  one line of body text (keep it under ~120 characters).
+#   url:      optional link opened by the action button (must start with http).
+#   urlLabel: optional text for the action button (defaults to the url).
+#
+# Lines starting with # are comments. Values may be written with or without
+# quotes; a trailing comment needs a space before the # when unquoted.
+
+notice:
+  enabled: true
+  id: "welcome-1"
+  title: "Welcome to ZeroStream"
+  message: "Install an extension from the Extensions tab and start streaming."
+  url: "https://t.me/projectredfox"
+  urlLabel: "Join Telegram"
