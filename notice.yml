@@ -24,7 +24,7 @@
 notice:
   enabled: true
   title: "🎉 Welcome to ZeroStream 0.2!"
-  image: "https://i.ibb.co/placeholder-banner.png"
+  image: "https://raw.githubusercontent.com/devfahim00/ZeroStream/refs/heads/main/banner.png"
   html: |
     <b>🎬 Welcome aboard!</b> Thanks for installing ZeroStream — here's what's new in <b>0.2</b>.<br><br>
 
