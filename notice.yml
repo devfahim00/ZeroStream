@@ -1,26 +1,35 @@
-# notice.yml — ZeroStream home banner
+# notice.yml — ZeroStream popup notice
 #
-# Everything under `notice:` shows as a card at the top of the app's Home
-# screen. Edit this file on main and every install picks it up on the next
-# Home refresh (no app update needed).
+# Everything under `notice:` shows as a popup card when the app opens
+# (ZeroStream 0.2+). Edit this file on main and every install picks it up
+# on the next app launch (no app update needed).
 #
-#   enabled:  true shows the banner, false hides it everywhere.
-#   title:    short bold headline (one line).
-#   message:  one line of body text (keep it under ~120 characters).
+#   enabled:  true shows the popup, false hides it everywhere.
+#   title:    short bold headline of the card.
+#   image:    optional banner image URL shown at the top of the card.
+#   html:     card body — real HTML. Supported tags include <b>, <i>, <u>,
+#             <br>, <p>, <small>, <big>, <font color="#RRGGBB"> and
+#             <a href="...">links</a>. Write it as a `|` block (indent 4).
 #   url:      optional link opened by the action button (must start with http).
 #   urlLabel: optional text for the action button (defaults to the url).
 #   id:       optional tag; bump it to force a re-show without editing text.
 #
-# Dismissals are per content (v0.1.1+): edit the title, message or link and
-# every user who dismissed the old version sees the banner again. `id` is
-# not needed for that — it is only an extra knob.
+# Dismissals are per content: edit the title, html, image or link and every
+# user who dismissed the old version sees the popup again. `id` is not
+# needed for that — it is only an extra knob.
 #
 # Lines starting with # are comments. Values may be written with or without
 # quotes; a trailing comment needs a space before the # when unquoted.
 
 notice:
   enabled: true
-  title: "This app is build with love"
-  message: "Install an extension from the Extensions tab and start streaming."
+  title: "ZeroStream 0.2 is here!"
+  html: |
+    <b>Downloads!</b> Grab any movie or episode from the details page and watch offline —
+    downloads keep running in the background, with progress, pause and resume.<br><br>
+    <font color="#22D3EE"><b>Also new:</b></font><br>
+    • Screen lock in the video player<br>
+    • Search history on the Search tab<br>
+    • Library sections: watch history, favorites and downloads
   url: "https://t.me/projectredfox"
   urlLabel: "Join Telegram"
