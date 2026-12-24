@@ -23,13 +23,25 @@
 
 notice:
   enabled: true
-  title: "ZeroStream 0.2 is here!"
+  title: "🎉 Welcome to ZeroStream 0.2!"
+  image: "https://i.ibb.co/placeholder-banner.png"
   html: |
-    <b>Downloads!</b> Grab any movie or episode from the details page and watch offline —
-    downloads keep running in the background, with progress, pause and resume.<br><br>
-    <font color="#22D3EE"><b>Also new:</b></font><br>
-    • Screen lock in the video player<br>
-    • Search history on the Search tab<br>
-    • Library sections: watch history, favorites and downloads
+    <b>🎬 Welcome aboard!</b> Thanks for installing ZeroStream — here's what's new in <b>0.2</b>.<br><br>
+
+    <font color="#22D3EE"><b>⬇️ Downloads</b></font><br>
+    Grab any movie or episode from the details page and watch offline. Downloads keep
+    running in the background — with live progress, pause and resume.<br><br>
+
+    <font color="#22D3EE"><b>✨ Also new in this release</b></font><br>
+    • <b>Screen lock</b> in the video player — no accidental taps<br>
+    • <b>Search history</b> on the Search tab<br>
+    • <b>Library sections</b> — watch history, favorites and downloads<br><br>
+
+    <font color="#22D3EE"><b>💬 Stay in the loop</b></font><br>
+    Join our Telegram for release notes, tips and early builds.<br>
+    <a href="https://t.me/projectredfox"><font color="#22D3EE"><u>t.me/projectredfox</u></font></a><br><br>
+
+    <small>Happy streaming! 🍿</small>
   url: "https://t.me/projectredfox"
   urlLabel: "Join Telegram"
+  id: "welcome-0.2"
