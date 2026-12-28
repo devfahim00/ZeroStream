@@ -142,36 +142,6 @@ ZeroStream ships on two channels, both published in
   (stable builds track stable, pre-releases track pre-releases).
 - The forced update gate makes sure no install stays behind on either channel.
 
-## Remote configuration
-
-The app is remotely controlled from this repository — no app update needed.
-Since v0.12.1-pre the configuration files live on the dedicated
-[`settings` branch](https://github.com/devfahim00/ZeroStream/tree/settings)
-(they are intentionally kept out of `main`, which stays a clean release hub):
-
-| File | Controls |
-| ---- | -------- |
-| [`settings` → `notice.yml`](https://github.com/devfahim00/ZeroStream/blob/settings/notice.yml) | The popup notice card shown when the app opens |
-| [`settings` → `settings.yml`](https://github.com/devfahim00/ZeroStream/blob/settings/settings.yml) | The daily ad gate (on/off, ad link, duration, prompt text) |
-
-Edit a file on the `settings` branch and every install picks the change up on
-the next app launch — usually within minutes (the raw content CDN caches for
-about 5 minutes). Both files are documented line-by-line with comments.
-
-## What's new
-
-| Version | Channel | Highlights |
-| ------- | ------- | ---------- |
-| [v0.12.1-pre](https://github.com/devfahim00/ZeroStream/releases/tag/v0.12.1-pre) | Pre-release | Remote configuration (notices + ad gate) now served from the dedicated `settings` branch |
-| [v0.12.0-pre](https://github.com/devfahim00/ZeroStream/releases/tag/v0.12.0-pre) | Pre-release | Forced update gate: updates always have the highest priority, dedicated full-screen update page with inline download, no bypass |
-| [v0.11.1-pre](https://github.com/devfahim00/ZeroStream/releases/tag/v0.11.1-pre) | Pre-release | Notice dialog keeps the CLOSE button on screen no matter how long the notice is |
-| [v0.11.0-pre](https://github.com/devfahim00/ZeroStream/releases/tag/v0.11.0-pre) | Pre-release | Daily ad gate with in-app ad browser and countdown |
-| [v0.10.1](https://github.com/devfahim00/ZeroStream/releases/tag/v0.10.1) | Stable | Fix: crash when installing Kotlin extensions |
-| [v0.10.0](https://github.com/devfahim00/ZeroStream/releases/tag/v0.10.0) | Stable | Kotlin extension engine (CloudStream-style plugins) alongside Rust |
-
-See [Releases](https://github.com/devfahim00/ZeroStream/releases) for the
-full history and per-release notes.
-
 ## Tech stack
 
 - **App:** Kotlin, Material 3 / Material You, ViewBinding, ConstraintLayout,
