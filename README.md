@@ -23,7 +23,7 @@
   <img src="https://img.shields.io/badge/Built%20with-Kotlin-7F52FF?logo=kotlin&logoColor=white&style=flat-square" alt="Kotlin" />
   <img src="https://img.shields.io/badge/Extension%20engines-Rust%20%2B%20Kotlin-F74C00?logo=rust&logoColor=white&style=flat-square" alt="Rust + Kotlin engines" />
   <img src="https://img.shields.io/badge/UI-Material%20You-6200EE?style=flat-square" alt="Material You" />
-  <img src="https://img.shields.io/badge/Channel-Pre--Release-orange?style=flat-square" alt="Pre-release channel" />
+  <img src="https://img.shields.io/badge/Channel-Stable-brightgreen?style=flat-square" alt="Stable channel" />
   <img src="https://img.shields.io/badge/Remote%20config-settings%20branch-22D3EE?style=flat-square" alt="Remote config" />
 </p>
 
@@ -56,8 +56,6 @@
 - [Features](#features)
 - [Download](#download)
 - [Release channels](#release-channels)
-- [Remote configuration](#remote-configuration)
-- [What's new](#whats-new)
 - [Tech stack](#tech-stack)
 - [Project family](#project-family)
 - [FAQ](#faq)
