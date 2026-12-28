@@ -10,7 +10,7 @@
 #   description - the text shown on the ad prompt card
 
 ad:
-  enabled: true
+  enabled: false
   url: "https://full-measure.org/4/5014a1ee5acc97973ab589dcd1ea27c7"
   duration: 15
   description: "One short ad per day keeps ZeroStream free for everyone. Thanks for the support!"
