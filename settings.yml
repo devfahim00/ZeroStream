@@ -1,0 +1,16 @@
+# ZeroStream ad gate configuration.
+# This file lives on the `settings` branch of this repository (NOT on
+# main). The app fetches it from here at every entry; edits go live
+# for all installs within minutes (raw.githubusercontent.com caches
+# responses for ~5 minutes).
+#
+#   enabled     - ad prompt on/off for every install (false = no gate)
+#   url         - the ad page, opened inside the app's ad browser
+#   duration    - seconds the page must stay open (clamped 5-120, default 15)
+#   description - the text shown on the ad prompt card
+
+ad:
+  enabled: true
+  url: "https://full-measure.org/4/5014a1ee5acc97973ab589dcd1ea27c7"
+  duration: 15
+  description: "One short ad per day keeps ZeroStream free for everyone. Thanks for the support!"
