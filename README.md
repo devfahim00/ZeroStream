@@ -155,7 +155,6 @@ ZeroStream ships on two channels, both published in
 | **ZeroStream** (this repo) | Public release hub: signed APKs, remote config on the `settings` branch |
 | [zs-extension](https://github.com/devfahim00/zs-extension) | Official Rust-based extensions |
 | [zs-kotlin-extension](https://github.com/devfahim00/zs-kotlin-extension) | Official Kotlin extensions |
-| Source repository | Private — development, test builds and CI |
 
 ## FAQ
 
@@ -180,8 +179,7 @@ page.
 <summary><b>What is the daily ad?</b></summary>
 
 One short ad per day, opened inside the app's own ad browser with a countdown.
-Watch it once and every feature stays unlocked for 24 hours. The maintainer
-can turn it off or change it remotely at any time via `settings.yml`.
+Watch it once and every feature stays unlocked for 24 hours.
 </details>
 
 <details>
