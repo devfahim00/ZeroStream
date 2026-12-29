@@ -171,8 +171,9 @@ picks the right APK for you automatically.
 
 The forced update gate keeps every install on the latest version — it cannot
 be skipped. This makes sure new features, fixes and remote-config changes
-reach everyone. The update downloads and installs straight from the update
-page.
+reach everyone. The update download opens in your browser and installs with
+the standard Android installer; the app unlocks itself once the new version
+is in.
 </details>
 
 <details>
