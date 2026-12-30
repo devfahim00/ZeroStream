@@ -24,7 +24,6 @@
   <img src="https://img.shields.io/badge/Extension%20engines-Rust%20%2B%20Kotlin-F74C00?logo=rust&logoColor=white&style=flat-square" alt="Rust + Kotlin engines" />
   <img src="https://img.shields.io/badge/UI-Material%20You-6200EE?style=flat-square" alt="Material You" />
   <img src="https://img.shields.io/badge/Channel-Stable-brightgreen?style=flat-square" alt="Stable channel" />
-  <img src="https://img.shields.io/badge/Remote%20config-settings%20branch-22D3EE?style=flat-square" alt="Remote config" />
 </p>
 
 <p align="center">
@@ -189,14 +188,6 @@ Watch it once and every feature stays unlocked for 24 hours.
 No — ZeroStream ships no content by design. Open the **Extensions** tab,
 install extensions from the official repositories (or any repository you
 trust), and the Home, Search and Player screens come alive.
-</details>
-
-<details>
-<summary><b>How do notices work?</b></summary>
-
-A popup card can be broadcast to every install by editing `notice.yml` on the
-`settings` branch. Dismissals are remembered per content — if the notice is
-edited, users who dismissed the old version see the new one once.
 </details>
 
 ## Community &amp; support
