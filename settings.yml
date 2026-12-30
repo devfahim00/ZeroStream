@@ -14,3 +14,9 @@ ad:
   url: "https://full-measure.org/4/5014a1ee5acc97973ab589dcd1ea27c7"
   duration: 15
   description: "One short ad per day keeps ZeroStream free for everyone. Thanks for the support!"
+
+# Extensions installed automatically (app 0.13.7+), one per line:
+#   <extension id>: <direct https link to the .zs file>
+# Each is installed once per device; a user who uninstalls it keeps it removed.
+extensions:
+  movielinkbd: https://raw.githubusercontent.com/devfahim00/zs-extension/main/extensions/movielinkbd-1.0.0.zs
