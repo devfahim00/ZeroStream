@@ -24,24 +24,40 @@
 
 notice:
   enabled: true
-  title: "🎉 New Extensions Added — Stream up to 4K!"
+  title: "🎉 1K Downloads in 7 Days — Thank You!"
+
   image: "https://raw.githubusercontent.com/devfahim00/ZeroStream/refs/heads/main/banner.png"
+
   html: |
-    <b>🎬 Big news, ZeroStream family!</b><br><br>
+    <b><font color="#22D3EE">🎊 1,000 DOWNLOADS • JUST 7 DAYS 🎊</font></b><br>
+    <small><font color="#94A3B8">━━━━━━━━━━━━━━━━━━━━━━━━━━━━</font></small><br><br>
 
-    <font color="#22D3EE"><b>🧩 New Extensions Available</b></font><br>
-    We've added a bunch of new extensions — you can install and use them right away.
-    Some of these extensions now let you stream in up to <b>4K</b> quality! 🎥<br><br>
+    <big><b><font color="#F472B6">🇬🇧 Thank You, ZeroStream Family!</font></b></big><br>
+    We just crossed <b><font color="#22D3EE">1,000 downloads</font></b> in only <b>7 days</b> — and that's
+    all because of <b>you</b>. 🙏<br><br>
 
-    <font color="#22D3EE"><b>🇧🇩 বাংলা</b></font><br>
-    অনেকগুলো নতুন <b>extension</b> যোগ করা হয়েছে — চাইলে এখনই ইনস্টল করে ব্যবহার করতে পারো।
-    এর মধ্যে কিছু extension আছে যেগুলো দিয়ে এখন <b>4K</b> পর্যন্ত স্ট্রিম করা যাবে। 🎬<br><br>
+    Every install, every share, every bit of feedback helped us get here.
+    This is just the beginning — more extensions, more quality, more
+    <b>4K</b> streaming coming your way. 🎥🍿<br><br>
 
-    <font color="#22D3EE"><b>💬 Stay in the loop / যোগাযোগ</b></font><br>
-    Join our Telegram for release notes, tips and early builds.<br>
+    <small><font color="#94A3B8">━━━━━━━━━━━━━━━━━━━━━━━━━━━━</font></small><br><br>
+
+    <big><b><font color="#F472B6">🇧🇩 ধন্যবাদ, ZeroStream পরিবার!</font></b></big><br>
+    মাত্র <b>৭ দিনে</b> আমরা <b><font color="#22D3EE">১,০০০ ডাউনলোড</font></b> পার করেছি —
+    আর এটা সম্ভব হয়েছে শুধু <b>আপনাদের</b> জন্যই। 🙏<br><br>
+
+    প্রতিটা ইনস্টল, প্রতিটা শেয়ার, প্রতিটা ফিডব্যাক আমাদের এখানে পৌঁছাতে
+    সাহায্য করেছে। এটা তো শুধু শুরু — আরও নতুন extension, আরও ভালো
+    কোয়ালিটি, আরও <b>4K</b> স্ট্রিমিং আসছে। 🎥🍿<br><br>
+
+    <small><font color="#94A3B8">━━━━━━━━━━━━━━━━━━━━━━━━━━━━</font></small><br><br>
+
+    <b><font color="#22D3EE">💬 Stay connected / যোগাযোগ</font></b><br>
+    Release notes, tips, early builds — সবকিছু Telegram-এ সবার আগে।<br>
     <a href="https://t.me/projectredfox"><font color="#22D3EE"><u>t.me/projectredfox</u></font></a><br><br>
 
     <small>Happy streaming! 🍿 / শুভ স্ট্রিমিং! 🍿</small>
+
   url: "https://t.me/projectredfox"
   urlLabel: "Join Telegram"
-  id: "extensions-4k"
+  id: "1k-downloads-thanks"
